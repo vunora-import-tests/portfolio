@@ -71,7 +71,7 @@ const NewsletterForm = ({ title = 'Subscribe to the newsletter' }) => {
             type='submit'
             disabled={subscribed}
           >
-            {subscribed ? (f.newsletter_form_button_label_1 ?? 'Thank you!') : (f.newsletter_form_button_label_2 ?? 'Sign up')}
+            {subscribed ? ('Thank you!') : ('Sign up')}
           </button>
         </div>
       </form>
