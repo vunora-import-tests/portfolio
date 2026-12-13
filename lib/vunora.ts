@@ -468,7 +468,6 @@ type FieldProxy = {
   banner_heading_1?: string
   banner_para_1?: string
   banner_para_2?: string
-  banner_para_3?: string
   banner_text_1?: string
   banner_text_2?: string
   header_subtitle_1?: string
@@ -480,12 +479,8 @@ type FieldProxy = {
   list_layout_para_1?: string
   list_layout_text_1?: string
   listlayout_title_1?: string
-  newsletter_form_button_label_1?: string
-  newsletter_form_button_label_2?: string
   newsletter_form_text_1?: string
   newsletter_form_text_2?: string
-  newsletter_form_text_3?: string
-  newsletter_form_text_4?: string
   pageseo_description_1?: string
   pagination_button_label_1?: string
   pagination_button_label_2?: string
@@ -495,8 +490,6 @@ type FieldProxy = {
   para_1?: string
   pre_button_aria_label_1?: string
   site_metadata_author_1?: string
-  site_metadata_description_1?: string
-  site_metadata_title_1?: string
   text_1?: string
   text_2?: string
   toc_inline_text_1?: string
