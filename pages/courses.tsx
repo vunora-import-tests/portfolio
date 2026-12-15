@@ -36,7 +36,7 @@ export default function Courses(): React.ReactElement {
   return (
     <>
       <PageSEO
-        title={f.site_metadata_author_1 ?? `Courses - ${siteMetadata.author}`}
+        title={`Courses - ${siteMetadata.author}`}
         description={siteMetadata.description}
       />
       <div className='fade-in divide-y-2 divide-gray-100 dark:divide-gray-800'>
