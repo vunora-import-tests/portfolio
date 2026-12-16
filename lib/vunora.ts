@@ -482,6 +482,9 @@ type FieldProxy = {
   newsletter_form_button_label_1?: string
   newsletter_form_button_label_2?: string
   newsletter_form_text_1?: string
+  newsletter_form_text_2?: string
+  newsletter_form_text_3?: string
+  newsletter_form_text_4?: string
   pageseo_description_1?: string
   pagination_button_label_1?: string
   pagination_button_label_2?: string
